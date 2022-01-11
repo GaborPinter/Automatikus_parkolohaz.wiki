@@ -33,5 +33,5 @@ Az E-mail megvalósítása pedig egy SMTP szerver amely segítségével levelet 
     server.quit()
 
 <img src="https://user-images.githubusercontent.com/88519301/148939531-e8189d6f-8cd2-465d-9796-f706be7c3d01.jpg"  width="290" height="300">
-<img src="https://user-images.githubusercontent.com/88519301/148938860-771be7b0-0350-413d-b781-370361ee47eb.jpg"  width="290" height="300">
+<img src="https://user-images.githubusercontent.com/88519301/148939437-fcbbd8c3-68da-4116-948a-1e7c6dcbaa48.jpg"  width="290" height="300">
 <img src="https://user-images.githubusercontent.com/88519301/148939600-f33a25cf-c950-4bee-99f1-675e920f5a37.jpg"  width="290" height="300">
