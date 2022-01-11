@@ -1,7 +1,6 @@
 <h1 align="center"> Automatikus parkolóház használati útmutató </h1>
 
 <p> Feladatunkban egy automatikus parkolóház működési mechanikáját dolgoztuk ki és szemléltetjük. <br> 
-<h4> A működés </h4>
 <h5> Az első menü </h5>
 A program futtatásakor az elsőként felugró menüből ki tudjuk választani hogy egy új autó jöjjön vagy már egy meglévő autó hagyja el a parkolóházat. (6. – 7. – 8. kép)<br>
 Az elhaladó autók közül azok, amelyek be szeretnének parkolni a parkolóházba, megállnak a sorompó előtt és annak függvényében, hogy a parkolóházban található-e szabad hely, illetve az adatbázisban az autók rendszáma szerepel-e, felnyílik vagy nem nyílik fel a sorompó. (1. kép) <br> Amennyiben a sorompó valamilyen oknál fogva zárva marad akkor az autó kénytelen tovább haladni és így is tesz. <br>
