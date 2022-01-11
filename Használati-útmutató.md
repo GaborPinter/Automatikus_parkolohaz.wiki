@@ -13,10 +13,9 @@ Ha a körülmények megfelelőek, akkor a sorompó felnyílása előtt lehetős�
 Ha a parkolóházban nincs több hely de új autót akarunk elhelyezni akkor ki kell választanunk egy már meglévő autót és el kell hagynia a parkolóházat.  <br>  
 Távozás során az autó tulajdonosa a sorompónál kap egy e-mailt hogy mekkora összeget vontak le a számlájáról. <br>
 A sorompónk színe egy vízszintes piros vonal amely középen felnyílik az autó belépése során. A parkolóházban a parkolókat fehér kordonnal választjuk el, amik a kijelzőn két darab kockát foglalnak el és a sárga színek jelzik a szabad helyeket ahova el tudjuk helyezni autóinkat majd az elhelyezés után a sárga szín pirossá válik azaz foglalt lesz. Fellelhető egy kétszer kettes sötétkék négyzet ami azt szemlélteti hogy a szenzorok tönkrementek és ezért ide értelem szerűen nem tud autó parkolni.  
-Van egy harmadlagos menünk is amely segítségével ki tudunk lépni a programból azaz a program futtatása leáll. <br>
+Van egy harmadlagos menünk is amely segítségével ki tudunk lépni a programból azaz a program futtatása leáll. <br><br>
 </p>
 
-<img src="https://user-images.githubusercontent.com/88519301/148939466-f63c9616-3329-45bc-852f-c659cde096d3.jpg" width="290" height="280">
-<img src="https://user-images.githubusercontent.com/88519301/148939466-f63c9616-3329-45bc-852f-c659cde096d3.jpg" width="290" height="280">
-<img src="https://user-images.githubusercontent.com/88519301/148939466-f63c9616-3329-45bc-852f-c659cde096d3.jpg" width="290" height="280">
+<img src="https://user-images.githubusercontent.com/88519301/148939478-ce26fa0e-9277-47df-b594-2d8f863eca1f.jpg" width="290" height="280">
+<img src="https://user-images.githubusercontent.com/88519301/148939514-e58f2a3a-19c5-4bff-b9da-f47c66bde45b.jpg" width="290" height="280">
 <img src="https://user-images.githubusercontent.com/88519301/148939466-f63c9616-3329-45bc-852f-c659cde096d3.jpg" width="290" height="280">
