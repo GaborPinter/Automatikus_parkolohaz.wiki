@@ -16,5 +16,7 @@ A sorompónk színe egy vízszintes piros vonal amely középen felnyílik az au
 Van egy harmadlagos menünk is amely segítségével ki tudunk lépni a programból azaz a program futtatása leáll. <br>
 </p>
 
-![20220111_101717](https://user-images.githubusercontent.com/88519301/148939466-f63c9616-3329-45bc-852f-c659cde096d3.jpg)
-
+<img src="https://user-images.githubusercontent.com/88519301/148939466-f63c9616-3329-45bc-852f-c659cde096d3.jpg" width="290" height="280">
+<img src="https://user-images.githubusercontent.com/88519301/148939466-f63c9616-3329-45bc-852f-c659cde096d3.jpg" width="290" height="280">
+<img src="https://user-images.githubusercontent.com/88519301/148939466-f63c9616-3329-45bc-852f-c659cde096d3.jpg" width="290" height="280">
+<img src="https://user-images.githubusercontent.com/88519301/148939466-f63c9616-3329-45bc-852f-c659cde096d3.jpg" width="290" height="280">
