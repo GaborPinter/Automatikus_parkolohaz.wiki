@@ -32,5 +32,7 @@ Az E-mail megvalósítása pedig egy SMTP szerver amely segítségével levelet 
     server.sendmail("parkolohaz2022@gmail.com", emailcim,msg.encode("utf-8"))
     server.quit()
 
-
-![20220111_102812](https://user-images.githubusercontent.com/88519301/148939531-e8189d6f-8cd2-465d-9796-f706be7c3d01.jpg)
+<img src="https://user-images.githubusercontent.com/88519301/148939531-e8189d6f-8cd2-465d-9796-f706be7c3d01.jpg"  width="290" height="300">
+<img src="https://user-images.githubusercontent.com/88519301/148939531-e8189d6f-8cd2-465d-9796-f706be7c3d01.jpg"  width="290" height="300">
+<img src="https://user-images.githubusercontent.com/88519301/148939531-e8189d6f-8cd2-465d-9796-f706be7c3d01.jpg"  width="290" height="300">
+<img src="https://user-images.githubusercontent.com/88519301/148939531-e8189d6f-8cd2-465d-9796-f706be7c3d01.jpg"  width="290" height="300">
