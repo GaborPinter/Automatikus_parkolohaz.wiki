@@ -1,6 +1,6 @@
 <h1 align="center"> Automatikus parkolóház használati útmutató </h1>
 
-<p > Feladatunkban egy automatikus parkolóház működési mechanikáját dolgoztuk ki és szemléltetjük. <br> 
+<p> Feladatunkban egy automatikus parkolóház működési mechanikáját dolgoztuk ki és szemléltetjük. <br> 
 <h4> A működés </h4>
 <h5> Az első menü </h5>
 A program futtatásakor az elsőként felugró menüből ki tudjuk választani hogy egy új autó jöjjön vagy már egy meglévő autó hagyja el a parkolóházat. (6. – 7. – 8. kép)<br>
@@ -11,7 +11,7 @@ Ha a körülmények megfelelőek, akkor a sorompó felnyílása előtt lehetős�
 <h5>Megtelt parkolóház esetén </h5>
 Ha a parkolóházban nincs több hely de új autót akarunk elhelyezni akkor ki kell választanunk egy már meglévő autót és el kell hagynia a parkolóházat. (4. kép) <br>  
 Távozás során az autó tulajdonosa a sorompónál kap egy e-mailt hogy mekkora összeget vontak le a számlájáról. (5. kép)<br>
-A sorompónk színe egy vízszintes piros vonal amely középen felnyílik az autó belépése során. A parkolóházban a parkolókat fehér kordonnal választjuk el amik a kijelzőn két darab kockát foglalnak el és a sárga színek jelzik a szabad helyeket ahova el tudjuk helyezni autóinkat majd az elhelyezés után a sárga szín pirossá válik azaz foglalt lesz. Fellelhető egy kétszer kettes sötétkék négyzet ami azt szemlélteti hogy a szenzorok tönkrementek és ezért ide értelem szerűen nem tud autó parkolni.  
+A sorompónk színe egy vízszintes piros vonal amely középen felnyílik az autó belépése során. A parkolóházban a parkolókat fehér kordonnal választjuk el, amik a kijelzőn két darab kockát foglalnak el és a sárga színek jelzik a szabad helyeket ahova el tudjuk helyezni autóinkat majd az elhelyezés után a sárga szín pirossá válik azaz foglalt lesz. Fellelhető egy kétszer kettes sötétkék négyzet ami azt szemlélteti hogy a szenzorok tönkrementek és ezért ide értelem szerűen nem tud autó parkolni.  
 Van egy harmadlagos menünk is amely segítségével ki tudunk lépni a programból azaz a program futtatása leáll. <br>
 <h5> Használt szerverek</h5>
 Az adatbázisunk egy MySql szerver és ebben tárolunk információkat pl.: ID,név,rendszám,bankkártya. Az E-mail megvalósítása pedig egy SMTP szerver amely segítségével levelet tudunk küldeni az autó tulajdonosának.</p>
