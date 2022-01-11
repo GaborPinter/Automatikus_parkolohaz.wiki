@@ -18,4 +18,4 @@ Van egy harmadlagos menünk is amely segítségével ki tudunk lépni a programb
 
 <img src="https://user-images.githubusercontent.com/88519301/148939478-ce26fa0e-9277-47df-b594-2d8f863eca1f.jpg" width="290" height="280">
 <img src="https://user-images.githubusercontent.com/88519301/148939514-e58f2a3a-19c5-4bff-b9da-f47c66bde45b.jpg" width="290" height="280">
-<img src="https://user-images.githubusercontent.com/88519301/148939466-f63c9616-3329-45bc-852f-c659cde096d3.jpg" width="290" height="280">
+<img src="https://user-images.githubusercontent.com/88519301/148939475-8bf79b27-9236-401d-b98e-90a1b8b86051.jpg" width="290" height="280">
